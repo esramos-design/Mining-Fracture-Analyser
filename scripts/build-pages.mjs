@@ -13,6 +13,7 @@ await mkdir(out, { recursive: true });
 const files = [
   "index.html",
   "ore-quality-scout.html",
+  "fleet-command-centre.html",
   "ore-quality-scout.js",
   "mechanics-guide.html",
   "v535-runtime.js",
